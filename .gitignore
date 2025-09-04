@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.idea/
+.env
+imgs/
+videos/
+final.mp4
+final_video.mp4
+stitched.mp4
+test.py
